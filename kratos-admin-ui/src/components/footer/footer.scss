@@ -1,0 +1,26 @@
+footer {
+  width: 100%;
+  background-color: var(--apple-gray-light);
+  margin-top: var(--spacing-xl);
+  padding: var(--spacing-xl) 0;
+  border-top: 0.5px solid rgba(0, 0, 0, 0.1);
+  color: var(--apple-gray);
+  font-size: 12px;
+  font-weight: 400;
+}
+
+a {
+  color: var(--themeColor);
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+  
+  &:hover {
+    opacity: 0.8;
+    text-decoration: underline;
+  }
+}
+
+p {
+  margin: var(--spacing-xs) var(--spacing-md);
+  line-height: 1.5;
+}

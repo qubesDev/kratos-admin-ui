@@ -1,0 +1,152 @@
+:root {
+  --themeColor: #0071e3;
+  --themeColorHover: #0077ed;
+  --codeFontFamily: "SF Mono", Monaco, "Cascadia Code", "Roboto Mono", Consolas, "Courier New", monospace;
+  
+  /* Apple-inspired colors */
+  --apple-blue: #0071e3;
+  --apple-gray: #86868b;
+  --apple-gray-light: #f5f5f7;
+  --apple-gray-dark: #1d1d1f;
+  --apple-white: #ffffff;
+  
+  /* Spacing - Apple uses generous spacing */
+  --spacing-xs: 8px;
+  --spacing-sm: 16px;
+  --spacing-md: 24px;
+  --spacing-lg: 40px;
+  --spacing-xl: 64px;
+  --spacing-xxl: 80px;
+}
+
+html {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  overflow-y: scroll;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: 17px;
+  line-height: 1.47059;
+  letter-spacing: -0.022em;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--apple-white);
+  color: var(--apple-gray-dark);
+  font-weight: 400;
+}
+
+code {
+  font-family: var(--codeFontFamily);
+  font-size: 0.9em;
+  color: var(--apple-gray-dark);
+  background-color: var(--apple-gray-light);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.codeStyle {
+  font-family: var(--codeFontFamily);
+  font-size: 0.9em;
+  background-color: var(--apple-gray-light);
+  color: var(--apple-gray-dark);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.contentDIV {
+  padding-top: var(--spacing-lg);
+  flex: 1;
+  background-color: var(--apple-white);
+}
+
+.outerDIV {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  background-color: var(--apple-white);
+}
+
+.container {
+  padding-right: var(--spacing-md);
+  padding-left: var(--spacing-md);
+  margin-right: auto;
+  margin-left: auto;
+  max-width: 100%;
+}
+
+@media (min-width: 768px) {
+  .container {
+    width: 750px;
+    padding-right: var(--spacing-lg);
+    padding-left: var(--spacing-lg);
+  }
+}
+
+@media (min-width: 992px) {
+  .container {
+    width: 970px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .container {
+    width: 1170px;
+  }
+}
+
+/* Apple-style smooth transitions */
+* {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Ensure text is visible - override Fluent UI dark theme */
+.outerDIV,
+.contentDIV,
+.container {
+  color: var(--apple-gray-dark) !important;
+}
+
+/* Ensure headings are visible */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--apple-gray-dark) !important;
+}
+
+/* Ensure paragraphs and text are visible */
+p, span, div, li {
+  color: inherit;
+}
+
+/* Tables and data grids */
+table, 
+[role="grid"],
+[role="table"] {
+  color: var(--apple-gray-dark) !important;
+  
+  td, th {
+    color: var(--apple-gray-dark) !important;
+  }
+}
+
+/* Clean scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--apple-gray);
+  border-radius: 4px;
+  opacity: 0.5;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  opacity: 0.8;
+}
